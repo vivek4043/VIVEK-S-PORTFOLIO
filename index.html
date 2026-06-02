@@ -1493,6 +1493,63 @@
       background: linear-gradient(90deg, var(--cyan), var(--purple));
     }
 
+    .proj-featured.accent-green::before {
+      background: linear-gradient(90deg, #00e5ff, #00ff87);
+    }
+
+    .proj-featured.proj-featured-small {
+      padding: 32px;
+      margin-bottom: 40px;
+    }
+
+    .feat-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .feat-label-cyan {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      color: var(--cyan);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 0;
+    }
+
+    .feat-title-rajdhani {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: var(--text-1);
+      margin-bottom: 6px;
+      letter-spacing: 0.03em;
+    }
+
+    .feat-subtitle-cyan {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--cyan);
+      letter-spacing: 0.06em;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+
+    .feat-desc-small {
+      font-family: 'Barlow', sans-serif;
+      font-size: 0.9rem;
+      color: var(--text-2);
+      line-height: 1.7;
+      margin-bottom: 24px;
+      max-width: 850px;
+    }
+
     .feat-label {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.65rem;
@@ -1865,6 +1922,11 @@
 
       .proj-featured {
         padding: 24px;
+      }
+
+      .proj-featured.proj-featured-small {
+        padding: 24px;
+        margin-bottom: 32px;
       }
     }
 
@@ -2796,7 +2858,7 @@
                 <div class="hero-stat-lbl">Internships</div>
               </div>
               <div>
-                <div class="hero-stat-val">10+</div>
+                <div class="hero-stat-val">11+</div>
                 <div class="hero-stat-lbl">Projects</div>
               </div>
               <div>
@@ -2922,7 +2984,7 @@
                 <div class="about-stat-lbl">Orgs Led</div>
               </div>
               <div class="about-stat">
-                <div class="about-stat-val">10+</div>
+                <div class="about-stat-val">11+</div>
                 <div class="about-stat-lbl">Projects</div>
               </div>
               <div class="about-stat">
@@ -3392,6 +3454,61 @@
                   <span style="margin-left:auto;">IDXSOC v1.0</span>
                 </div>
               </div>
+            </div>
+          </div>
+
+          <!-- JS Convert Featured Card -->
+          <div class="proj-featured accent-green proj-featured-small">
+            <div class="feat-header-row">
+              <div class="feat-label-cyan">
+                ⚡ PREMIUM TOOL — SERVERLESS · CLIENT-SIDE · OWASP HARDENED
+              </div>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="cert-badge badge-green">🛡 OWASP Hardened</span>
+                <span class="cert-badge badge-cyan">🔒 Zero Data Transmission</span>
+              </div>
+            </div>
+            <div class="feat-title-rajdhani">JS Convert</div>
+            <div class="feat-subtitle-cyan">SERVERLESS CODE-TO-DOCUMENT COMPILER</div>
+            <p class="feat-desc-small">A premium 100% client-side web application that transforms JavaScript/TypeScript source code, comments, variables, and markdown structures into fully styled Word, PDF, and PowerPoint documents — directly inside the browser. Source code never leaves the local machine.</p>
+            
+            <div class="feat-metrics" style="max-width: 850px; margin-bottom: 24px;">
+              <div class="feat-metric">
+                <div class="feat-metric-val">100%</div>
+                <div class="feat-metric-lbl">Client-Side</div>
+              </div>
+              <div class="feat-metric">
+                <div class="feat-metric-val">3 Formats</div>
+                <div class="feat-metric-lbl">DOCX · PDF · PPTX</div>
+              </div>
+              <div class="feat-metric">
+                <div class="feat-metric-val">0 Servers</div>
+                <div class="feat-metric-lbl">Fully Offline</div>
+              </div>
+            </div>
+
+            <ul class="feat-bullets" style="margin-bottom: 24px; max-width: 850px;">
+              <li>100% client-side AST-like compiler — source code never transmitted to any server, guaranteeing absolute data privacy and offline capability.</li>
+              <li>Multi-format export engines using docx.js, jsPDF + AutoTable, and PptxGenJS to convert raw syntax into clean documents and presentations.</li>
+              <li>OWASP-hardened security — Injection Shield regex tokenizer blocks XSS and malicious scripts; File Ingestion Guards cap uploads at 2MB to prevent browser memory exhaustion.</li>
+              <li>Serverless license activation using monthly-rotating cryptographic codes computed on-device, delivered via mailto: SMTP — zero database or backend infrastructure required.</li>
+            </ul>
+
+            <div class="feat-stack" style="margin-bottom: 24px;">
+              <span class="stack-tag">HTML5</span>
+              <span class="stack-tag">Vanilla JS</span>
+              <span class="stack-tag">CSS3</span>
+              <span class="stack-tag">docx.js</span>
+              <span class="stack-tag">jsPDF</span>
+              <span class="stack-tag">PptxGenJS</span>
+              <span class="stack-tag">jsPDF-AutoTable</span>
+              <span class="stack-tag">OWASP</span>
+              <span class="stack-tag">Regex Tokenizer</span>
+            </div>
+
+            <div class="feat-links">
+              <a href="#" class="btn-primary" style="font-size:0.75rem;padding:10px 20px;">View Project →</a>
+              <a href="https://github.com/vivek4043" target="_blank" rel="noopener" class="btn-secondary" style="font-size:0.75rem;padding:10px 20px;">Source Code</a>
             </div>
           </div>
 
